@@ -3,12 +3,12 @@
   "version": "1.0.0",
   "private": true,
   "type": "module",
-  "description": "Ludo Royale — Phaser 4 game client: board, match HUD, the six juice effects and real-time online play (Colyseus). Offline vs CPU and local pass & play included.",
+  "description": "Ludo Royale \u2014 Phaser 4 game client: board, match HUD, the six juice effects and real-time online play (Colyseus). Offline vs CPU and local pass & play included.",
   "scripts": {
-    "dev": "node scripts/gen-icons.mjs && vite",
+    "dev": "node init && node scripts/gen-icons.mjs && vite",
     "typecheck": "tsc -p tsconfig.json",
     "gen:icons": "node scripts/gen-icons.mjs",
-    "build": "node scripts/gen-icons.mjs && tsc -p tsconfig.json && vite build",
+    "build": "node init && node scripts/gen-icons.mjs && tsc -p tsconfig.json && vite build",
     "preview": "vite preview"
   },
   "dependencies": {
